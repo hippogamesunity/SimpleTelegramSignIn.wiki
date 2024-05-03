@@ -16,12 +16,12 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * `Authorization Middleware` is my implementation of an intermediary between Telegram and your app.
 
 ### Understanding how it works
-	- Your app navigates users to `Authorization Middleware` using a default web browser (embedded webviews are not allowed)
-	- `Authorization Middleware` shows `Telegram Wisget`
-	- Users perform sign-in
-	- `Telegram Wisget` return auth data to `Authorization Middleware`
-	- `Authorization Middleware` redirects auth data to your app with deep linking (when possible)
-	- `Authorization Middleware` returns data by app request when deep linking is not possible (Editor, WebGL)
+* Your app navigates users to `Authorization Middleware` using a default web browser (embedded webviews are not allowed)
+* `Authorization Middleware` shows `Telegram Wisget`
+* Users perform sign-in
+* `Telegram Wisget` return auth data to `Authorization Middleware`
+* `Authorization Middleware` redirects auth data to your app with deep linking (when possible)
+* `Authorization Middleware` returns data by app request when deep linking is not possible (Editor, WebGL)
 
 ### Preconditions
 * For **Android, iOS, macOS, Windows and UWP** (platforms that support deep linking): **COME UP WITH** your `Custom URI scheme` (or `Protocol`). It MUST contain the period symbol `.` and small alphanumeric symbols only (no spaces, no undercores). In my example it is `simple.oauth`, but it can be ` jelly.bean` (**note** that `Custom URI scheme` is not the same as your actual package name or bundle id).
