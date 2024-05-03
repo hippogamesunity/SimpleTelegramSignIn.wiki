@@ -19,7 +19,7 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * Your app navigates users to `Authorization Middleware` using a default web browser (embedded webviews are not allowed)
 * `Authorization Middleware` shows `Telegram Widget`
 * Users perform sign-in
-* `Telegram Wisget` returns auth data to `Authorization Middleware`
+* `Telegram Widget` returns auth data to `Authorization Middleware`
 * `Authorization Middleware` redirects auth data to your app with deep linking (when possible)
 * `Authorization Middleware` returns data by app request when deep linking is not possible (Editor, WebGL)
 
