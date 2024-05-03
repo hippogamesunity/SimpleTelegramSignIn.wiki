@@ -32,7 +32,7 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * For **Windows**: refer to [Settings for Windows](https://github.com/hippogamesunity/SimpleTelegramSignIn/wiki/Settings-for-Windows) section
 
 ### Setup steps
-1) Add [https://web.telegram.org/a/#93372553](@BotFather) on Telegram
+1) Add [@BotFather](https://web.telegram.org/a/#93372553) on Telegram
 2) Create a new bot with `/newbot` command, provide name and `username`
 3) Execute `/setdomain` command and add `https://hippogames.dev` (`Authorization Middleware`)
 4) Configure `Resources/TelegramAuthSettings.asset`
