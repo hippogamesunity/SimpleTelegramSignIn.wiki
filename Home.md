@@ -17,8 +17,8 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 
 ### Understanding how it works
 * Your app navigates users to `Authorization Middleware` using a default web browser (embedded webviews are not allowed)
-* `Authorization Middleware` shows `Telegram Widget`
-* Users perform sign-in
+* `Authorization Middleware` shows `Telegram Widget` or performs silent auth call (depending on `ShowTelegramWidget` setting)
+* Users perform sign-in inside Telegram popup
 * `Telegram Widget` returns auth data to `Authorization Middleware`
 * `Authorization Middleware` redirects auth data to your app with deep linking (when possible)
 * `Authorization Middleware` returns data by app request when deep linking is not possible (Editor, WebGL)
@@ -36,8 +36,10 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 2) Create a new bot with `/newbot` command, provide name and `username`
 3) Execute `/setdomain` command and add `https://hippogames.dev` (`Authorization Middleware`)
 4) Configure `Resources/TelegramAuthSettings.asset`
-	* Set `Bot Name` which is `username` from step 2
+	* Set `Bot Id` (digits only, without #) which is displayed in Telegram conversation with your bot
+	* Set `Bot Name` (without @) which is `username` from step 2
 	* Set `Custom Uri Scheme` picked in Preconditions
+	* Set `ShowTelegramWidget` if needed (otherwise silent auth will be called)
 	
 ### Checklist
 - [x] `Custom URI scheme` is picked, and it has a different value than `simple.oauth`
