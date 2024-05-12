@@ -74,6 +74,7 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * For security reasons Telegram allows OAuth in trusted browsers only. Requests from embedded browsers (web views) and emulators may be blocked.
 * When using deep linking for **Windows**, `Force Single Instance` should be enabled in `Player Settings`.
 * The App Store review team may reject your app with the reason "poor user experience" if you're using `Sign in with Telegram` as a primary method. Implement [Sign in with Apple](https://docs.unity.com/ugs/manual/authentication/manual/platform-signin-apple) as a primary method or implement the functionality to create user accounts inside the app.
+* When `ShowTelegramWidget` is set to False some browsers may block popups or promt a user.
 
 ### Support
 * [FAQ & Troubleshooting](https://github.com/hippogamesunity/SimpleTelegramSignIn/wiki/FAQ-&-Troubleshooting)
