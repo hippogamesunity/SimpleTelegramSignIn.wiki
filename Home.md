@@ -62,7 +62,7 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * Disable debug logs for production by setting `TelegramAuth.DebugLog = false`
 
 ### Next steps (optional)
-* Consider deploying your own `Authorization Middleware` (feel free to request ASP.NET source codes from me)
+* It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 * You can use this asset with `async` methods, just refer to `TelegramAuthAsync.cs` for examples
 
 ### Notes
